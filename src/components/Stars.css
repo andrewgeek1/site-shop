@@ -1,0 +1,9 @@
+.fa-star {
+  color: #ccc;
+  margin: 2px;
+  font-size: 20px;
+}
+
+.fa-star.active {
+  color: orange;
+}
